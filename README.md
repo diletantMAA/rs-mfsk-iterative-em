@@ -1,6 +1,8 @@
 # Программный комплекс моделирования итеративного приёма сигналов $M$-FSK с кодами Рида — Соломона и $EM$-оцениванием параметров канала
 # MATLAB/C-MEX Simulation Suite for Iterative $M$-FSK + Reed–Solomon Reception with EM Channel Parameter Estimation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25538356.svg)](https://doi.org/10.5281/zenodo.25538356)
+
 [**Описание на русском языке**](#описание-комплекса-ru) | [**English Documentation**](#overview-en)
 
 ---
