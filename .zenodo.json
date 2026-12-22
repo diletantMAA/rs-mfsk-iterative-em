@@ -1,0 +1,37 @@
+{
+  "title": "MATLAB/C-MEX Simulation Suite for Iterative Reception of Noncoherent M-FSK with Reed-Solomon Codes and EM Channel Parameter Estimation",
+  "upload_type": "software",
+  "description": "Self-contained MATLAB and C-MEX simulation suite accompanying the paper by A. A. Malyutin, M. D. Portnichenko, and A. N. Zyuzin on iterative reception of noncoherent M-FSK waveforms with outer Reed-Solomon codes and expectation-maximisation (EM/ECM) channel parameter estimation in decametre-band (HF) channels. Includes pure MATLAB reference implementations, a 70x C-MEX accelerator for Koetter-Vardy interpolation and Roth-Ruckenstein root finding over GF(32), paired Monte Carlo benchmarks across five receiver configurations (B, F, E, P, O), and extended verification protocols (K0-K9).",
+  "creators": [
+    {
+      "name": "Malyutin, Alexander A.",
+      "affiliation": "JSC NVP PROTEK, Voronezh, Russian Federation",
+      "orcid": "0009-0002-6260-9818"
+    },
+    {
+      "name": "Portnichenko, Mikhail D.",
+      "affiliation": "JSC NVP PROTEK, Voronezh, Russian Federation",
+      "orcid": "0009-0007-1594-0475"
+    },
+    {
+      "name": "Zyuzin, Alexander N.",
+      "affiliation": "JSC NVP PROTEK, Voronezh, Russian Federation",
+      "orcid": "0009-0005-5087-7091"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Reed-Solomon codes",
+    "Koetter-Vardy decoding",
+    "algebraic soft-decision decoding",
+    "M-FSK",
+    "iterative reception",
+    "expectation-maximisation",
+    "HF communications",
+    "impulsive noise",
+    "narrowband interference",
+    "MATLAB",
+    "MEX"
+  ],
+  "access_right": "open"
+}

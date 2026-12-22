@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "При использовании данного программного комплекса в научных публикациях просим ссылаться на работу авторов / If you use this software in your research, please cite the authors' work below."
+title: "MATLAB/C-MEX Simulation Suite for Iterative Reception of Noncoherent M-FSK with Reed-Solomon Codes and EM Channel Parameter Estimation"
+authors:
+  - family-names: "Малютин (Malyutin)"
+    given-names: "Александр Александрович (Alexander A.)"
+    orcid: "https://orcid.org/0009-0002-6260-9818"
+    affiliation: "АО НВП «ПРОТЕК» (JSC NVP PROTEK)"
+  - family-names: "Портниченко (Portnichenko)"
+    given-names: "Михаил Дмитриевич (Mikhail D.)"
+    orcid: "https://orcid.org/0009-0007-1594-0475"
+    affiliation: "АО НВП «ПРОТЕК» (JSC NVP PROTEK)"
+  - family-names: "Зюзин (Zyuzin)"
+    given-names: "Александр Николаевич (Alexander N.)"
+    orcid: "https://orcid.org/0009-0005-5087-7091"
+    affiliation: "АО НВП «ПРОТЕК» (JSC NVP PROTEK)"
+version: 1.0.0
+date-released: 2026-12-22
+license: MIT
+repository-code: "https://github.com/diletantMAA/rs-mfsk-iterative-em"
+url: "https://github.com/diletantMAA/rs-mfsk-iterative-em"
